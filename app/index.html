@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" light>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, user-scalable=yes">
+
+    <title>ShowToAI</title>
+    <link rel="icon" href="favicon.ico">
+
+    <meta name="description" content="Tangible playground for ShowToAI visual editing tools">
+    <meta name="theme-color" content="#ffffff">
+
+    <meta property="og:title" content="ShowToAI Sandbox">
+    <meta property="og:description" content="Tangible playground for ShowToAI visual editing tools">
+    <meta property="og:image" content="/tuts/position.gif">
+    <meta property="og:url" content="/index.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="/tuts/position.gif">
+    <meta name="twitter:image:alt" content="UI card having elements moved around and then put back">
+
+
+    <meta name="mobile-web-app-capable" content="yes">
+    <link rel="stylesheet" href="https://unpkg.com/material-components-web@8.0.0/dist/material-components-web.min.css">
+    <link async rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="bundle.css">
+
+  </head>
+  <body>
+    <vis-bug></vis-bug>
+
+    <main>
+      <article span1x2 class="artboard Hello-World!" intro grid="rows" horizontally-aligned="center" vertically-distributed="between">
+        <label with-info>
+          <summary>Artboard_00-FinalFinal-v2</summary>
+          <i title="The following set of artboards are for you to try ShowToAI in an inconsequential way. ShowToAI is more like an instrument than other tools, so hands on is by far the best way to learn it. Each artboard here is a mini lesson and is begging you to fix it. Have fun, break things, and learn about your new webpage powers through interactive learning!">?</i>
+        </label>
+
+        <!-- <a href="#" class="github">
+          <img src="https://s3.amazonaws.com/github/ribbons/forkme_right_darkblue_121621.png" alt="Fork me on GitHub">
+        </a> -->
+        <figure>
+          <picture>
+            <svg style="width:160px;height:160px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+    <linearGradient id="cBot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#cBg)"/>
+  <!-- Top half of geometric S (shifted & snapping) -->
+  <path d="M188 74 H104 C82 74 72 86 72 102 C72 118 84 128 104 128 H144" fill="none" stroke="url(#cTop)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Bottom half of geometric S -->
+  <path d="M68 182 H152 C174 182 184 170 184 154 C184 138 172 128 152 128 H112" fill="none" stroke="url(#cBot)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Small AI diamond spark at top-right tip -->
+  <path d="M196 54 L201 68 L215 73 L201 78 L196 92 L191 78 L177 73 L191 68 Z" fill="#FACC15"/>
+</svg>
+        </div>
+      </article>
+
+      <article span2x1 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_changing_space_inside_elements">
+          <summary title="Hotkey is 'p'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm2 4v-2H3c0 1.1.89 2 2 2zM3 9h2V7H3v2zm12 12h2v-2h-2v2zm4-18H9c-1.11 0-2 .9-2 2v10c0 1.1.89 2 2 2h10c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 12H9V5h10v10zm-8 6h2v-2h-2v2zm-4 0h2v-2H7v2z"/>
+            </svg>
+            Padding Tool
+          </summary>
+          <i title="Like the margin tool, this one can feel strange at first. I totally get it, was for me too. But of all the ways I went about designing this interaction, this was by far the fastest to learn and most capable. Practice it by making the links below more spacious, then try to make a nice looking condensed version.">?</i>
+        </label>
+        <div class="tips">
+          <p> Hotkey <kbd>p</kbd></p>
+        </div>
+        <div fit-height grid vertically-aligned="center" horizontally-aligned="center">
+          <nav>
+            <a class="padding-link" href="#">Home</a>
+            <a class="padding-link" href="#">About</a>
+            <a class="padding-link" href="#">Docs</a>
+            <a class="padding-link" href="#">Code</a>
+            <a class="padding-link" href="#">Contact</a>
+          </nav>
+        </div>
+      </article>
+
+      <article span1x1 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_changing_drop_shadows">
+          <summary>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69zM12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6c3.31 0 6 2.69 6 6s-2.69 6-6 6z"/>
+            </svg>
+            Drop Shadow Tool
+          </summary>
+          <i title="This one is an odd one but fit into the keyboard matrix really well and ends up being quite fun. Try changing the direction of the light source below, almost feels like you control the sun.">?</i>
+        </label>
+        <div class="tips">
+          <p>Hotkey <kbd>d</kbd></p>
+        </div>
+        <div fit-height grid vertically-aligned="center" horizontally-aligned="center">
+          <div class="filled-circle shadow-circle"></div>
+        </div>
+      </article>
+
+      <article span1x1 flex class="dark artboard">
+        <div grid="rows" horizontally-aligned="center" vertically-aligned="center" vertically-distributed="around">
+          <small>press</small>
+          <div>
+            <span class="key">?</span>
+          </div>
+          <h2>for help</h2>
+        </div>
+      </article>
+
+      <article span1x1 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_moving_anything_anywhere_by_dragging">
+          <summary title="Hotkey is 'l'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M15.54 5.54L13.77 7.3 12 5.54 10.23 7.3 8.46 5.54 12 2zm2.92 10l-1.76-1.77L18.46 12l-1.76-1.77 1.76-1.77L22 12zm-10 2.92l1.77-1.76L12 18.46l1.77-1.76 1.77 1.76L12 22zm-2.92-10l1.76 1.77L5.54 12l1.76 1.77-1.76 1.77L2 12z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+            Position Tool
+          </summary>
+          <i title="This plus the delete tool can really help you get an idea out without caring about the document or how things flow. It's a great escape hatch and dramatic design changing tool. Go nuts with it, use it on much more than the current artboard.">?</i>
+        </label>
+        <div class="tips">
+          <p> Hotkey <kbd>l</kbd></p>
+          <p> Click to select, then click hold and drag anything around</p>
+        </div>
+        <div fit-height grid vertically-aligned="center" horizontally-aligned="center">
+          <p style="text-align: center;">Move this artboard to somewhere wierd!</p>
+        </div>
+      </article>
+
+      <article span2x1 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_aligning_distributing_and_changing_layout_direction">
+          <summary title="Hotkey is 'a'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="transform:rotateZ(90deg);">
+              <path d="M10 20h4V4h-4v16zm-6 0h4v-8H4v8zM16 9v11h4V9h-4z"/>
+            </svg>
+            Align Tool
+          </summary>
+          <i title="This puts all the handy buttons from the pathfinder tool at your fingertips. This tool is much more powerful than it may appear on the surface. Expect more tutorials and trainers coming to help you get the best out of this tool. For now, try selecting the container of the following text nodes, select the align tool, then use your arrow keys to align the elements around. Hold shift to change the way they distribute too.">?</i>
+        </label>
+        <div class="tips">
+          <p> Hotkey <kbd>a</kbd></p>
+        </div>
+        <div class="Use_the_align_tool_arrow_keys_on_me!" fit-height grid vertically-aligned="center" horizontally-aligned="center">
+          <a class="padding-link" href="#">Left</a>
+          <a class="padding-link" href="#">Right</a>
+          <a class="padding-link" href="#">Up</a>
+          <a class="padding-link" href="#">Down</a>
+          <a class="padding-link" href="#">Shift+Left</a>
+        </div>
+      </article>
+
+      <article span1x1 flex class="dark artboard For_fun-copy_my_styles">
+        <div grid="rows" horizontally-aligned="center" vertically-aligned="center" vertically-distributed="around">
+          <div>
+            <!-- <h2><kbd>opt+delete</kbd></h2> -->
+            <h2>No undo..</h2>
+            <h2>yet!</h2>
+            <h2>BUT<br>
+              <small>You can unstyle</small>
+            </h2>
+          </div>
+        </div>
+      </article>
+
+      <article span2x1 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_selecting_elements_programatically">
+          <summary title="Hotkey is 's'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+            </svg>
+            Search Tool
+          </summary>
+          <i title="This can help you either be more specific about what you're selecting or massively select lots of elements at the same time. It's a great way to select things you know by name or type. I really wish a design tool has this feature. Give it a shot!">?</i>
+        </label>
+        <div class="tips">
+          <p> Hotkey <kbd>s</kbd></p>
+        </div>
+        <div class="Use_the_search_tool_to_select_elements!" fit-height grid="rows" vertically-aligned="center" horizontally-aligned="center">
+          <h4 class="Select_me_programmatically search-title">Select me by searching ".search-title"</h4>
+          <div class="Select_all_my_children_programatically">
+            <a class="search-link" href="#">Search</a>
+            <a class="search-link" href="#">".search-link"</a>
+            <a class="search-link" href="#">To</a>
+            <a class="search-link" href="#">Select</a>
+            <a class="search-link" href="#">Us</a>
+          </div>
+        </div>
+      </article>
+
+      <article span2x1 grid="rows" padded class="artboard Delete_styles" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_deleting_styles_kinda_undoing!">
+          <summary>Delete styles</summary>
+          <i title="With one swift keypress you can remove all the changes you made and put the element back to it's initial state and design.">?</i>
+        </label>
+        <div class="tips">
+          <p> Press <kbd>opt+del</kbd> to remove inline styles</p>
+          <small class="Fix_me!">Ew, get rid of these terrible edits someone (me) did! 👇</small>
+        </div>
+        <div fit-height grid vertically-aligned="center" horizontally-aligned="center">
+          <h2 style="font-size: 3rem; color: green; text-shadow: 0 2px 4px red; font-weight: bold;">Fix Me!</h2>
+        </div>
+      </article>
+
+      <article span2x2 padded class="artboard" grid="rows" horizontally-distributed="between">
+        <label with-info class="Practice_changing_colors_with_your_keyboard!">
+          <summary title="Hotkey is 'h'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+              <path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 9 6.5 9 8 9.67 8 10.5 7.33 12 6.5 12zm3-4C8.67 8 8 7.33 8 6.5S8.67 5 9.5 5s1.5.67 1.5 1.5S10.33 8 9.5 8zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 5 14.5 5s1.5.67 1.5 1.5S15.33 8 14.5 8zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 9 17.5 9s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+            </svg>
+            HueShift
+          </summary>
+          <i title="This is my favorite tool of all of them, and I really want you to get a feel of what's it's doing. So here's a little sandbox, go nuts, really really give this tool a try!">?</i>
+        </label>
+        <div class="tips">
+          <p>Hotkey <kbd>[</kbd> or <kbd>]</kbd> to switch between foreground/background</p>
+          <p>Try multi-selecting all these circles and changing their hue contextually, it makes a pretty light show</p>
+        </div>
+        <div bgfg fit-height>
+          <div class="filled-circle google-blue">1</div>
+          <div class="filled-circle google-red">2</div>
+          <div class="filled-circle google-yellow">3</div>
+          <div class="filled-circle google-green">4</div>
+        </div>
+      </article>
+
+    </main>
+
+    <script src="bundle.js" type="module" defer></script>
+  </body>
+</html>

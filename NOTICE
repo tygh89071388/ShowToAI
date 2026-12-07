@@ -1,0 +1,17 @@
+ShowToAI
+Copyright 2026 DragonYao
+
+This product is an independent derivative project built upon
+GoogleChromeLabs/ProjectVisBug (https://github.com/GoogleChromeLabs/ProjectVisBug),
+created by Adam Argyle and licensed under the Apache License, Version 2.0.
+
+ShowToAI is NOT affiliated with, endorsed by, or sponsored by Google LLC or
+the VisBug project. The ShowToAI name and logo are original assets created
+for this project; original VisBug logos and trademarks have been removed.
+
+Modifications and additions in ShowToAI include:
+- Visual change tracker and one-click export (AI-ready Prompt, CSS diff, JSON, Markdown)
+- Hold-to-preview-original comparison (` key)
+- Element rotate and width/sizing tools
+- Bilingual UI and export output (Traditional Chinese / English)
+- Brand identity and packaging for AI-assisted frontend workflows

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2E93"/>
+    </linearGradient>
+    <linearGradient id="cBot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#cBg)"/>
+  <!-- Top half of geometric S (shifted & snapping) -->
+  <path d="M188 74 H104 C82 74 72 86 72 102 C72 118 84 128 104 128 H144" fill="none" stroke="url(#cTop)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Bottom half of geometric S -->
+  <path d="M68 182 H152 C174 182 184 170 184 154 C184 138 172 128 152 128 H112" fill="none" stroke="url(#cBot)" stroke-width="26" stroke-linecap="round"/>
+  <!-- Small AI diamond spark at top-right tip -->
+  <path d="M196 54 L201 68 L215 73 L201 78 L196 92 L191 78 L177 73 L191 68 Z" fill="#FACC15"/>
+</svg>

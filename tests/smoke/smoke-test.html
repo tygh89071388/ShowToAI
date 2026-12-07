@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ShowToAI smoke test</title>
+</head>
+<body>
+  <div id="target" style="width:100px;height:40px;background:#eee;">Target element</div>
+
+  <script>
+    // bundle.min.js is injected dynamically by smoke-test.mjs / regression-test.mjs via
+    // page.addScriptTag({path, type:'module'}) — file:// + <script type=module src=...>
+    // fails Chromium's strict MIME-type check for module scripts (no such
+    // restriction applies to how the real extension loads it via chrome-extension://).
+    window.__attachVisBug = async () => {
+      await customElements.whenDefined('vis-bug')
+      const existing = document.querySelector('vis-bug')
+      if (existing) existing.remove()
+      const vb = document.createElement('vis-bug')
+      document.body.appendChild(vb)
+      window.__vb = vb
+      return true
+    }
+  </script>
+</body>
+</html>

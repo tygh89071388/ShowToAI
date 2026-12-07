@@ -1,0 +1,12 @@
+.DS_Store
+.vscode
+node_modules/
+docs/ai/
+scratchpad/
+app/bundle.js
+app/bundle.min.js
+app/bundle.css
+extension/toolbar/bundle.min.js
+extension/toolbar/bundle.css
+extension/build
+extension/tuts
